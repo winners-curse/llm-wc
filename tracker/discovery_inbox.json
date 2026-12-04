@@ -2209,5 +2209,645 @@
     "last_modified": "2026-11-07 02:47:10+00:00",
     "found_at": "2026-11-18T03:32:20+00:00",
     "status": "to review"
+  },
+  {
+    "id": "nebius/SWE-rebench-leaderboard-trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard-trajectories",
+    "downloads": 54840,
+    "query": "leaderboard",
+    "last_modified": "2026-11-16 15:03:47+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-ko-llm-leaderboard/requests-backup",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-ko-llm-leaderboard/requests-backup",
+    "downloads": 43516,
+    "query": "leaderboard",
+    "last_modified": "2024-10-03 10:15:00+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "grafanalabs/o11y-bench-leaderboard",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/grafanalabs/o11y-bench-leaderboard",
+    "downloads": 29017,
+    "query": "leaderboard",
+    "last_modified": "2026-10-28 08:42:30+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "KRAFTON/terminal-bench-2-leaderboard",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/KRAFTON/terminal-bench-2-leaderboard",
+    "downloads": 21221,
+    "query": "leaderboard",
+    "last_modified": "2026-02-12 07:12:00+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "introvoyz041/terminal-bench-2-leaderboard",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/introvoyz041/terminal-bench-2-leaderboard",
+    "downloads": 20656,
+    "query": "leaderboard",
+    "last_modified": "2026-04-17 21:02:52+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "antinomyhq/terminal-bench-2-leaderboard-1",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/antinomyhq/terminal-bench-2-leaderboard-1",
+    "downloads": 19854,
+    "query": "leaderboard",
+    "last_modified": "2026-02-23 21:19:12+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "rubiss89/terminal-bench-2-leaderboard",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/rubiss89/terminal-bench-2-leaderboard",
+    "downloads": 17185,
+    "query": "leaderboard",
+    "last_modified": "2026-04-03 21:45:18+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "DNSTerminus/mobile-coder-terminus-bench-2-leaderboard",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/DNSTerminus/mobile-coder-terminus-bench-2-leaderboard",
+    "downloads": 16128,
+    "query": "leaderboard",
+    "last_modified": "2026-05-30 04:01:30+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "dmitry-bogachev/terminal-bench-2-leaderboard",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/dmitry-bogachev/terminal-bench-2-leaderboard",
+    "downloads": 13496,
+    "query": "leaderboard",
+    "last_modified": "2026-03-07 17:13:54+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "arafatcline/terminal-bench-2-leaderboard",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/arafatcline/terminal-bench-2-leaderboard",
+    "downloads": 13035,
+    "query": "leaderboard",
+    "last_modified": "2026-04-11 19:45:03+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "suchirsalhan/beetle-eval-results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/suchirsalhan/beetle-eval-results",
+    "downloads": 4797,
+    "query": "eval results",
+    "last_modified": "2026-09-04 23:39:24+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "Zachary1150/MergeExpert-eval-results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/Zachary1150/MergeExpert-eval-results",
+    "downloads": 2300,
+    "query": "eval results",
+    "last_modified": "2026-05-11 12:55:10+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "eyuansu71/lmms-eval-embodied-results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/eyuansu71/lmms-eval-embodied-results",
+    "downloads": 1231,
+    "query": "eval results",
+    "last_modified": "2026-10-21 15:22:23+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "GhostScientist/deepwiki-eval-results-v2",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/GhostScientist/deepwiki-eval-results-v2",
+    "downloads": 809,
+    "query": "eval results",
+    "last_modified": "2026-09-11 05:33:17+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "nyu-dice-lab/lm-eval-results-Kukedlc-NeuralMergeTest-001-private",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/nyu-dice-lab/lm-eval-results-Kukedlc-NeuralMergeTest-001-private",
+    "downloads": 766,
+    "query": "eval results",
+    "last_modified": "2024-11-27 04:41:03+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "nyu-dice-lab/lm-eval-results-teknium-OpenHermes-2.5-Mistral-7B-private",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/nyu-dice-lab/lm-eval-results-teknium-OpenHermes-2.5-Mistral-7B-private",
+    "downloads": 758,
+    "query": "eval results",
+    "last_modified": "2024-11-23 22:02:53+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "nyu-dice-lab/lm-eval-results-nbeerbower-bophades-mistral-math-DPO-7B-private",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/nyu-dice-lab/lm-eval-results-nbeerbower-bophades-mistral-math-DPO-7B-private",
+    "downloads": 572,
+    "query": "eval results",
+    "last_modified": "2024-12-03 10:05:39+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "aksh-n/tinker_sft_frontier-specv8-reggt_mpl28672-eval-results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/aksh-n/tinker_sft_frontier-specv8-reggt_mpl28672-eval-results",
+    "downloads": 551,
+    "query": "eval results",
+    "last_modified": "2026-02-09 20:35:31+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "nyu-dice-lab/lm-eval-results-AbacusResearch-haLLawa4-7b-private",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/nyu-dice-lab/lm-eval-results-AbacusResearch-haLLawa4-7b-private",
+    "downloads": 542,
+    "query": "eval results",
+    "last_modified": "2024-11-24 20:08:13+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "nyu-dice-lab/lm-eval-results-Contamination-contaminated_proof_7b_v1.0-private",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/nyu-dice-lab/lm-eval-results-Contamination-contaminated_proof_7b_v1.0-private",
+    "downloads": 535,
+    "query": "eval results",
+    "last_modified": "2024-11-25 01:55:19+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "DAIRLab/phystwin_offline_evaluation_results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/DAIRLab/phystwin_offline_evaluation_results",
+    "downloads": 213,
+    "query": "evaluation results",
+    "last_modified": "2026-12-02 00:55:28+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "TongkunGuan/PerceptRL-evaluation-results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/TongkunGuan/PerceptRL-evaluation-results",
+    "downloads": 59,
+    "query": "evaluation results",
+    "last_modified": "2026-11-25 16:26:43+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "CoreyMorris/hugging-face-LLM-evaluation-results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/CoreyMorris/hugging-face-LLM-evaluation-results",
+    "downloads": 50,
+    "query": "evaluation results",
+    "last_modified": "2023-07-24 17:10:40+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "CodeInsightTeam/evaluation_results",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/CodeInsightTeam/evaluation_results",
+    "downloads": 44,
+    "query": "evaluation results",
+    "last_modified": "2026-02-17 06:07:10+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "include-results/model_results_per_sample",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/include-results/model_results_per_sample",
+    "downloads": 39,
+    "query": "per-sample",
+    "last_modified": "2026-05-25 12:39:14+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "RylanSchaeffer/per_sample_scores.hellaswag.acc.2024-05-31",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/RylanSchaeffer/per_sample_scores.hellaswag.acc.2024-05-31",
+    "downloads": 26,
+    "query": "per-sample",
+    "last_modified": "2025-09-22 00:41:58+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "TongZheng1999/iter_1_reinforce_baseline_per_sample_200epoch_strong_init_step_150_processed_Merge",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/TongZheng1999/iter_1_reinforce_baseline_per_sample_200epoch_strong_init_step_150_processed_Merge",
+    "downloads": 21,
+    "query": "per-sample",
+    "last_modified": "2026-04-11 04:24:53+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "mkhalifa/llama-3.1-70b-instruct-math-trajectories-2-sample-per-problem",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/mkhalifa/llama-3.1-70b-instruct-math-trajectories-2-sample-per-problem",
+    "downloads": 19,
+    "query": "per-sample",
+    "last_modified": "2025-01-29 00:43:31+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "mkhalifa/llama-3.1-70b-instruct-math-trajectories-4-sample-per-problem",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/mkhalifa/llama-3.1-70b-instruct-math-trajectories-4-sample-per-problem",
+    "downloads": 19,
+    "query": "per-sample",
+    "last_modified": "2025-01-29 00:43:36+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_Tap-M__Luna-AI-Llama2-Uncensored",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_Tap-M__Luna-AI-Llama2-Uncensored",
+    "downloads": 2261,
+    "query": "details",
+    "last_modified": "2023-10-13 11:27:35+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_gpt2",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_gpt2",
+    "downloads": 1997,
+    "query": "details",
+    "last_modified": "2024-03-23 06:19:40+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_01-ai__Yi-34B",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_01-ai__Yi-34B",
+    "downloads": 1968,
+    "query": "details",
+    "last_modified": "2023-12-01 14:52:34+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-67b-base",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-67b-base",
+    "downloads": 1934,
+    "query": "details",
+    "last_modified": "2023-12-08 15:11:58+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_01-ai__Yi-6B",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_01-ai__Yi-6B",
+    "downloads": 1917,
+    "query": "details",
+    "last_modified": "2023-12-01 14:47:33+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B",
+    "downloads": 1916,
+    "query": "details",
+    "last_modified": "2024-05-28 19:42:58+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_NExtNewChattingAI__shark_tank_ai_7b_v2",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_NExtNewChattingAI__shark_tank_ai_7b_v2",
+    "downloads": 1890,
+    "query": "details",
+    "last_modified": "2023-12-30 02:11:02+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_mosaicml__mpt-30b",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mosaicml__mpt-30b",
+    "downloads": 1833,
+    "query": "details",
+    "last_modified": "2023-12-04 21:19:47+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_mistralai__Mistral-7B-Instruct-v0.2",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mistralai__Mistral-7B-Instruct-v0.2",
+    "downloads": 1802,
+    "query": "details",
+    "last_modified": "2023-12-12 03:41:32+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_Yukang__Llama-2-7b-longlora-32k-ft",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_Yukang__Llama-2-7b-longlora-32k-ft",
+    "downloads": 1786,
+    "query": "details",
+    "last_modified": "2023-12-03 15:57:24+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_YeungNLP__firefly-zephyr-6x7b-lora",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_YeungNLP__firefly-zephyr-6x7b-lora",
+    "downloads": 1711,
+    "query": "details",
+    "last_modified": "2023-12-29 18:54:11+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-7b-chat",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-7b-chat",
+    "downloads": 1710,
+    "query": "details",
+    "last_modified": "2024-01-05 10:40:58+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_deepseek-ai__deepseek-coder-6.7b-instruct",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_deepseek-ai__deepseek-coder-6.7b-instruct",
+    "downloads": 1702,
+    "query": "details",
+    "last_modified": "2024-01-05 09:43:10+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "OALL/details_failspy__Smaug-Llama-3-70B-Instruct-abliterated-v3",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/OALL/details_failspy__Smaug-Llama-3-70B-Instruct-abliterated-v3",
+    "downloads": 1687,
+    "query": "details",
+    "last_modified": "2024-06-07 10:43:17+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_diffnamehard__Mistral-CatMacaroni-slerp-uncensored",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_diffnamehard__Mistral-CatMacaroni-slerp-uncensored",
+    "downloads": 1665,
+    "query": "details",
+    "last_modified": "2023-12-29 10:26:44+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B-Instruct",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B-Instruct",
+    "downloads": 1656,
+    "query": "details",
+    "last_modified": "2024-04-19 09:24:56+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-67b-chat",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_deepseek-ai__deepseek-llm-67b-chat",
+    "downloads": 1652,
+    "query": "details",
+    "last_modified": "2024-01-20 05:34:30+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "open-llm-leaderboard-old/details_deepseek-ai__deepseek-coder-1.3b-instruct",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_deepseek-ai__deepseek-coder-1.3b-instruct",
+    "downloads": 1639,
+    "query": "details",
+    "last_modified": "2023-12-04 15:06:11+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "foreverCuSO4/transfer-bench-trajectories-20260901-fleet256",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/foreverCuSO4/transfer-bench-trajectories-20260901-fleet256",
+    "downloads": 31347,
+    "query": "trajectories",
+    "last_modified": "2026-09-07 03:47:23+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "jerryyan/routerbench-trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/jerryyan/routerbench-trajectories",
+    "downloads": 25376,
+    "query": "trajectories",
+    "last_modified": "2026-11-08 05:57:02+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "CooperBench/trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/CooperBench/trajectories",
+    "downloads": 17152,
+    "query": "trajectories",
+    "last_modified": "2026-01-28 07:55:21+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "search-swe/trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/search-swe/trajectories",
+    "downloads": 16365,
+    "query": "trajectories",
+    "last_modified": "2026-11-27 03:56:31+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "idacy/transferable-monitoring-trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/idacy/transferable-monitoring-trajectories",
+    "downloads": 14509,
+    "query": "trajectories",
+    "last_modified": "2026-04-10 05:09:45+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "project-telos/trajectories_train_single_step",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/project-telos/trajectories_train_single_step",
+    "downloads": 13638,
+    "query": "trajectories",
+    "last_modified": "2026-01-23 19:31:52+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "SleshAI/web-agent-trajectories-sample",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/SleshAI/web-agent-trajectories-sample",
+    "downloads": 6911,
+    "query": "trajectories",
+    "last_modified": "2026-11-23 10:22:18+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "lukakuma/web-trajectories-fail",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/lukakuma/web-trajectories-fail",
+    "downloads": 6448,
+    "query": "trajectories",
+    "last_modified": "2026-11-13 09:19:26+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "aisa-group/ResearchArena-Trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/aisa-group/ResearchArena-Trajectories",
+    "downloads": 6303,
+    "query": "trajectories",
+    "last_modified": "2026-09-23 09:57:54+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "rmems/incident-response-oncall-trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/rmems/incident-response-oncall-trajectories",
+    "downloads": 6159,
+    "query": "trajectories",
+    "last_modified": "2026-11-21 07:48:12+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "riotu-lab/Synthetic-UAV-Flight-Trajectories",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/riotu-lab/Synthetic-UAV-Flight-Trajectories",
+    "downloads": 5326,
+    "query": "trajectories",
+    "last_modified": "2024-12-26 07:36:09+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "Quixty/cadgenbench-submissions",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/Quixty/cadgenbench-submissions",
+    "downloads": 12224,
+    "query": "submissions",
+    "last_modified": "2026-10-09 08:54:05+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "huggingface12341/sn58-vector-submissions",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/huggingface12341/sn58-vector-submissions",
+    "downloads": 6608,
+    "query": "submissions",
+    "last_modified": "2026-12-04 05:19:52+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "deepsai8/nttd-submissions",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/deepsai8/nttd-submissions",
+    "downloads": 205,
+    "query": "submissions",
+    "last_modified": "2026-08-24 10:24:49+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "GPUMODE/one-layer-deeper-submissions",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/GPUMODE/one-layer-deeper-submissions",
+    "downloads": 196,
+    "query": "submissions",
+    "last_modified": "2026-09-07 23:45:56+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "GEM-submissions/lewtun__this-is-a-test__1646052811",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/GEM-submissions/lewtun__this-is-a-test__1646052811",
+    "downloads": 164,
+    "query": "submissions",
+    "last_modified": "2022-02-28 12:53:35+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
+  },
+  {
+    "id": "argus-benchmark/submissions",
+    "where": "huggingface",
+    "url": "https://huggingface.co/datasets/argus-benchmark/submissions",
+    "downloads": 163,
+    "query": "submissions",
+    "last_modified": "2026-11-30 21:59:11+00:00",
+    "found_at": "2026-12-04T06:38:25+00:00",
+    "status": "to review"
   }
 ]

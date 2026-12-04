@@ -1,7 +1,7 @@
 {
   "alpaca_eval_2": {
-    "checked_at": "2026-11-18T03:32:05+00:00",
-    "last_success": "2026-11-18T03:32:05+00:00",
+    "checked_at": "2026-12-04T06:38:16+00:00",
+    "last_success": "2026-12-04T06:38:16+00:00",
     "result": "same_as_reference",
     "upstream": {
       "data_path_commit": "474386e3be4159b3ebe8f755071e706c47ea7f4f",
@@ -11,8 +11,8 @@
     }
   },
   "livebench": {
-    "checked_at": "2026-11-18T03:32:08+00:00",
-    "last_success": "2026-11-18T03:32:08+00:00",
+    "checked_at": "2026-12-04T06:38:18+00:00",
+    "last_success": "2026-12-04T06:38:18+00:00",
     "result": "same_as_reference",
     "upstream": {
       "date": "2025-04-07T20:34:22+00:00",
@@ -26,8 +26,8 @@
     "result": "retired"
   },
   "swebench_lite": {
-    "checked_at": "2026-11-18T03:31:38+00:00",
-    "last_success": "2026-11-18T03:31:38+00:00",
+    "checked_at": "2026-12-04T06:37:55+00:00",
+    "last_success": "2026-12-04T06:37:55+00:00",
     "result": "unchanged",
     "snapshot_id": "20260901T025340Z_193160a",
     "upstream": {
@@ -37,10 +37,9 @@
     }
   },
   "swebench_multilingual": {
-    "checked_at": "2026-11-18T03:37:09+00:00",
-    "last_success": "2026-11-18T03:37:09+00:00",
-    "reports": 1,
-    "result": "updated",
+    "checked_at": "2026-12-04T06:37:55+00:00",
+    "last_success": "2026-12-04T06:37:55+00:00",
+    "result": "unchanged",
     "snapshot_id": "20260901T025340Z_193160a",
     "upstream": {
       "date": "2026-09-01T02:53:40Z",
@@ -49,10 +48,9 @@
     }
   },
   "swebench_multimodal": {
-    "checked_at": "2026-11-18T03:36:32+00:00",
-    "last_success": "2026-11-18T03:36:32+00:00",
-    "reports": 1,
-    "result": "updated",
+    "checked_at": "2026-12-04T06:37:55+00:00",
+    "last_success": "2026-12-04T06:37:55+00:00",
+    "result": "unchanged",
     "snapshot_id": "20260901T025340Z_193160a",
     "upstream": {
       "date": "2026-09-01T02:53:40Z",
@@ -61,15 +59,14 @@
     }
   },
   "swebench_pro": {
-    "checked_at": "2026-11-18T03:31:39+00:00",
-    "last_success": "2026-11-18T03:31:39+00:00",
-    "reports": 1,
-    "result": "updated",
+    "checked_at": "2026-12-04T06:37:56+00:00",
+    "last_success": "2026-12-04T06:37:56+00:00",
+    "result": "unchanged",
     "snapshot_id": "20261118_469bc5f"
   },
   "swebench_test": {
-    "checked_at": "2026-11-18T03:31:38+00:00",
-    "last_success": "2026-11-18T03:31:38+00:00",
+    "checked_at": "2026-12-04T06:37:56+00:00",
+    "last_success": "2026-12-04T06:37:56+00:00",
     "result": "unchanged",
     "snapshot_id": "20260901T025340Z_193160a",
     "upstream": {
@@ -79,8 +76,8 @@
     }
   },
   "swebench_verified": {
-    "checked_at": "2026-11-18T03:30:59+00:00",
-    "last_success": "2026-11-18T03:30:59+00:00",
+    "checked_at": "2026-12-04T06:37:55+00:00",
+    "last_success": "2026-12-04T06:37:55+00:00",
     "result": "unchanged",
     "snapshot_id": "20260901T025340Z_193160a",
     "upstream": {
@@ -90,19 +87,19 @@
     }
   },
   "tau2": {
-    "checked_at": "2026-11-18T03:31:54+00:00",
-    "last_success": "2026-11-18T03:31:54+00:00",
+    "checked_at": "2026-12-04T06:38:05+00:00",
+    "last_success": "2026-12-04T06:38:05+00:00",
     "result": "unchanged",
     "snapshot_id": "20261023_0763c6e",
     "upstream": {
-      "date": "2026-11-04T17:50:43Z",
-      "revision": "62bfa5114ff619a41c680d66aa21214f9b64f43c",
-      "url": "https://github.com/sierra-research/tau2-bench/commit/62bfa5114ff619a41c680d66aa21214f9b64f43c"
+      "date": "2026-12-01T22:01:16Z",
+      "revision": "eb922f20204e3ed2e639699c87c6844f294d48e2",
+      "url": "https://github.com/sierra-research/tau2-bench/commit/eb922f20204e3ed2e639699c87c6844f294d48e2"
     }
   },
   "wildbench_v2": {
-    "checked_at": "2026-11-18T03:32:08+00:00",
-    "last_success": "2026-11-18T03:32:08+00:00",
+    "checked_at": "2026-12-04T06:38:18+00:00",
+    "last_success": "2026-12-04T06:38:18+00:00",
     "result": "same_as_reference",
     "upstream": {
       "data_path_commit": "d6b8dcaf377d173d031980f97c16e1a82618c03d",
