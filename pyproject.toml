@@ -23,8 +23,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://sikunxu.com/llm-wc/"
-Repository = "https://github.com/iamsikun/llm-wc"
+Homepage = "https://winners-curse.github.io/llm-wc/"
+Repository = "https://github.com/winners-curse/llm-wc"
 
 [tool.setuptools]
 package-dir = { "" = "src" }

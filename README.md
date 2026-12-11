@@ -1,7 +1,7 @@
 # SOTA or Luck? The winner's curse and rank uncertainty in LLM leaderboards
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.22227-b31b1b.svg?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.22227)
-[![Website](https://img.shields.io/badge/website-sikunxu.com%2Fllm--wc-0a7d5a.svg)](https://sikunxu.com/llm-wc/)
+[![Website](https://img.shields.io/badge/website-winners--curse.github.io%2Fllm--wc-0a7d5a.svg)](https://winners-curse.github.io/llm-wc/)
 [![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-3776ab.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -9,7 +9,7 @@
 a finite set of tasks, so part of it is luck. Sorting models by score rewards
 that luck: the top scores come out inflated, and the order is less certain than
 it looks. This repository measures both effects for any leaderboard where you
-have per-task results, and the [project website](https://sikunxu.com/llm-wc/)
+have per-task results, and the [project website](https://winners-curse.github.io/llm-wc/)
 applies the same analysis to public leaderboards every month.
 
 ![SWE-bench Verified: the top observed scores and their adjusted values (left), and the range of ranks each system could plausibly hold (right)](docs/assets/headline.png)
@@ -74,7 +74,7 @@ bootstraps for tasks that are not independent.
 ## Leaderboard tracker and website
 
 `src/llm_wc/tracker/` keeps RULER reports for public leaderboards current and builds the
-[project website](https://sikunxu.com/llm-wc/). It refreshes the data monthly and lets you
+[project website](https://winners-curse.github.io/llm-wc/). It refreshes the data monthly and lets you
 browse each leaderboard's adjusted scores, rank probabilities, and tiers. Each leaderboard also
 keeps a frozen reference edition: the pinned snapshot in `resources/`, analyzed exactly as in `results/ruler_audit/`.
 

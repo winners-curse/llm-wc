@@ -149,8 +149,7 @@ variable `TRACKER_UPDATES` is `true`. The deploy job runs only if `PUBLISH_SITE`
 4. Optionally, set `site.goatcounter` in `tracker/registry.yaml` to a GoatCounter site code to count
    page views and clicks on links marked `data-track` (no cookies).
 5. Run "Deploy site" once from the Actions tab. The site is served at
-   `https://sikunxu.com/llm-wc/` (the account's custom domain;
-   `iamsikun.github.io/llm-wc/` redirects there).
+   `https://winners-curse.github.io/llm-wc/`.
 
 ## Reference fidelity
 
